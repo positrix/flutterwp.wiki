@@ -6,3 +6,8 @@
 * Flutter SDK
 * Android Studio
 * WordPress website
+
+### Notes
+* Uses BLoC to manage state
+* Uses `flutter_wordpress` plugin
+
